@@ -3,6 +3,9 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+# Dex-pre-opt exclusions
+$(call add-product-dex-preopt-module-config,MotoSignatureApp,disable)
+
 # Inherit the proprietary files
 $(call inherit-product, vendor/motorola/devonf-motcamera/devonf-motcamera-vendor.mk)
 
